@@ -100,6 +100,11 @@ window.QUEST_DATA = [
         type: "宝箱"
       },
       {
+        name: "現場実績記録簿",
+        url: "https://claude.ai/artifact/66sQKAERGsCyetjEkjBn7U",
+        type: "魔導書"
+      },
+      {
         name: "報連相下書き作成",
         url: "https://docs.google.com/spreadsheets/d/1ipOvA8VD6DK-470a-eNWo0YElVA9SMjMA31CpEW6CBo/edit?usp=drive_link",
         type: "宝箱"
