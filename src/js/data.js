@@ -248,6 +248,11 @@ window.QUEST_DATA = [
         url: "https://claude.ai/code/artifact/29084bba-fc15-43e2-a9eb-7e38ac889b24",
         type: "魔導書"
       },
+      {
+        name: "ダイホーン",
+        url: "https://claude.ai/artifact/EKZxDkUYn3ot3PcfG3pini",
+        type: "魔導書"
+      },
     ],
   },
   // ------------------------------------------------------------
