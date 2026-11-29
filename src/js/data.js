@@ -62,7 +62,7 @@ window.QUEST_DATA = [
       },
       {
         name: "グランドデザイン",
-        url: "https://claude.ai/artifact/7ECpcKnAcEP81YTDpFULNw#results",
+        url: "https://claude.ai/artifact/7ECpcKnAcEP81YTDpFULNw",
         type: "魔導書"
       },
       {
