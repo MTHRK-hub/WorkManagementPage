@@ -62,7 +62,8 @@ window.QUEST_DATA = [
       },
       {
         name: "グランドデザイン",
-        url: "https://docs.google.com/spreadsheets/d/1-lZz9AtqslRSp1wlEB9mvtPyxdpgZZYzUHb4h2LXsTk/edit?usp=drivesdk", type: "巻物"
+        url: "https://claude.ai/artifact/7ECpcKnAcEP81YTDpFULNw#results",
+        type: "魔導書"
       },
       {
         name: "ピロさんシェアまとめ",
@@ -76,6 +77,11 @@ window.QUEST_DATA = [
       {
         name: "各種フォーマット",
         url: "https://docs.google.com/document/d/1_zo1nt08pJXLrmf6cvCV20ITXrNGkzLGfVvpC7NUSNc/edit?usp=drive_link",
+        type: "巻物"
+      },
+      {
+        name: "旧GD",
+        url: "https://docs.google.com/spreadsheets/d/1-lZz9AtqslRSp1wlEB9mvtPyxdpgZZYzUHb4h2LXsTk/edit?usp=drivesdk",
         type: "巻物"
       },
     ],
