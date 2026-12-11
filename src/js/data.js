@@ -209,6 +209,11 @@ window.QUEST_DATA = [
         type: "魔導書"
       },
       {
+        name: "Instagram投稿生成",
+        url: "https://claude.ai/artifact/6xJwxYmYxttDpYtk8SWXXT",
+        type: "魔導書"
+      },
+      {
         name: "肉体改善記録",
         url: "https://claude.ai/artifact/JHhBBmxUx7C3FYGpoif9D5",
         type: "魔導書"
