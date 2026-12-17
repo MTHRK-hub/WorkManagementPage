@@ -209,7 +209,7 @@ window.QUEST_DATA = [
         type: "魔導書"
       },
       {
-        name: "Instagram投稿生成",
+        name: "インスタライダー",
         url: "https://claude.ai/artifact/6xJwxYmYxttDpYtk8SWXXT",
         type: "魔導書"
       },
@@ -240,9 +240,9 @@ window.QUEST_DATA = [
         type: "宝箱"
       },
       {
-        name: "タスク管理表",
-        url: "https://docs.google.com/spreadsheets/d/1QH04_3vLtpthoxl1u8q_EBCdkMHGxfm0FdiffZ0FB-s/edit?usp=drivesdk",
-        type: "巻物"
+        name: "タスク状況一覧",
+        url: "https://claude.ai/artifact/HfjmkyZT8Mq4E9KJ2cJNPP",
+        type: "魔導書"
       },
       {
         name: "広報用フォルダ",
@@ -263,6 +263,11 @@ window.QUEST_DATA = [
         name: "ダイホーン",
         url: "https://claude.ai/artifact/EKZxDkUYn3ot3PcfG3pini",
         type: "魔導書"
+      },
+      {
+        name: "旧タスク管理表",
+        url: "https://docs.google.com/spreadsheets/d/1QH04_3vLtpthoxl1u8q_EBCdkMHGxfm0FdiffZ0FB-s/edit?usp=drivesdk",
+        type: "巻物"
       },
     ],
   },
